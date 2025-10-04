@@ -1,0 +1,39 @@
+.gallery-section {
+  padding: 40px 20px;      /* rapikan padding atas-bawah */
+  text-align: center;
+}
+
+.gallery-section h2 {
+  margin-top: 0px;           /* hilangkan jarak atas */
+  margin-bottom: 30px;     /* kasih jarak secukupnya ke gambar */
+  font-size: 32px;
+  color: #333;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+  gap: 20px;               /* jarak antar card */
+  padding: 0;              /* jangan ada padding tambahan */
+  margin: 0 auto;          /* center grid */
+  max-width: 1200px;       /* biar konten ga terlalu melebar */
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: auto;            /* biar proporsional */
+  display: block;
+  object-fit: cover;
+}

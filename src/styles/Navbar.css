@@ -1,0 +1,71 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between; /* bagi 3 kolom */
+  align-items: center;
+
+  padding: 0 40px;   /* kasih ruang kiri & kanan */
+  background: #cb3b0f;
+  box-sizing: border-box;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo img {
+  height: 100px;   /* logo lebih besar */
+  width: auto;
+  margin-right: 50px;
+}
+
+/* MENU TENGAH */
+.menu {
+  flex: 1;              /* isi tengah */
+  display: flex;
+  justify-content: left;
+  gap: 35px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+   text-decoration: underline; /* muncul underline saat hover */
+   color: black; /* opsional, bisa sekalian ganti warna */
+}
+
+/* AUTH (KANAN) */
+.auth {
+  display: flex;
+  gap: 12px;
+  padding-right: 20px; /* ruang kanan biar ga kepotong */
+}
+
+.auth button {
+  padding: 8px 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.auth button:hover {
+    transform: scale(1.05);
+
+}
+
+.signin {
+  background: #f0f0f0;
+}
+
+.signup {
+  background: #333;
+  color: #fff;
+}

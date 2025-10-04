@@ -1,0 +1,26 @@
+* {
+    font-family :gretaros;
+}
+
+body {
+  /* margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(-45deg, black, orange);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+  font-family: Arial, sans-serif; */
+ margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  /* Background gradasi */
+  background: linear-gradient(to bottom, #cb3b0f, #ffae00, #140e0eff);
+  min-height: 100vh;
+}
+
+@keyframes gradientMove {
+  /* 0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; } */
+}
