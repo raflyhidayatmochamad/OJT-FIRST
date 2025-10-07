@@ -5,7 +5,7 @@ function MapSection() {
   return (
     <section className="map">
     <h2><b>Our branch store</b></h2>
-     <img src="/image/map(1).jpg" alt="Map" />
+     <img src="/image/Map.gif" alt="Map" />
     </section>
   );
 }

@@ -3,7 +3,6 @@
   top: 0;
   left: 0;
   width: 100%;
-
   display: flex;
   justify-content: space-between; /* bagi 3 kolom */
   align-items: center;
@@ -15,11 +14,18 @@
 }
 
 /* LOGO */
-.logo img {
-  height: 100px;   /* logo lebih besar */
+
+ .logo img {
+  height: 120px;    /* kamu bisa ubah nilai ini sesuai kebutuhan */
   width: auto;
   margin-right: 50px;
+  margin-top: -5px;
 }
+
+
+
+  
+
 
 /* MENU TENGAH */
 .menu {
